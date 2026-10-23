@@ -2,86 +2,90 @@ const questions = [
     {
         question: "¿Cuál es tu color favorito?",
         options: [
-            { answer: "Rojo", img: "rojo.png", points: { "Hello Kitty": 4, "My Melody": 1, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 1, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Rosado", img: "rosado.png", points: { "Hello Kitty": 2, "My Melody": 4, "Cinnamoroll": 1, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 1, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Azul", img: "azul.png", points: { "Hello Kitty": 1, "My Melody": 0, "Cinnamoroll": 3, "Chococat": 1, "Tuxedo Sam": 4, "Pochacco": 1, "Kuromi": 0, "Pompompurin": 1, "Keroppi": 1, "Badtz-Maru": 3 } },
-            { answer: "Verde", img: "verde.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 1, "Pochacco": 1, "Kuromi": 0, "Pompompurin": 2, "Keroppi": 4, "Badtz-Maru": 0 } },
-            { answer: "Negro", img: "negro.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 4, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 4, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 4 } },
-            { answer: "Blanco", img: "blanco.png", points: { "Hello Kitty": 2, "My Melody": 2, "Cinnamoroll": 4, "Chococat": 0, "Tuxedo Sam": 1, "Pochacco": 2, "Kuromi": 2, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 2 } },
-            { answer: "Amarillo", img: "amarillo.png", points: { "Hello Kitty": 1, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 4, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Morado", img: "morado.png", points: { "Hello Kitty": 1, "My Melody": 1, "Cinnamoroll": 1, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 4, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 2 } }
+            { answer: "Rojo", img: "rojo.webp", points: { "Hello Kitty": 5, "My Melody": 3, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 1, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Rosado", img: "rosado.webp", points: { "Hello Kitty": 3, "My Melody": 5, "Cinnamoroll": 1, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Azul", img: "azul.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 3, "Chococat": 0, "Tuxedo Sam": 5, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 1 } },
+            { answer: "Verde", img: "verde.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 1, "Kuromi": 0, "Pompompurin": 3, "Keroppi": 5, "Badtz-Maru": 0 } },
+            { answer: "Negro", img: "negro.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 3, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 1, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 5 } },
+            { answer: "Blanco", img: "blanco.webp", points: { "Hello Kitty": 3, "My Melody": 0, "Cinnamoroll": 5, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 1, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Amarillo", img: "amarillo.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 3, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 5, "Keroppi": 1, "Badtz-Maru": 0 } },
+            { answer: "Morado", img: "morado.webp", points: { "Hello Kitty": 0, "My Melody": 3, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 5, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 1 } }
         ]
     },
     {
         question: "¿Qué tipo de comida prefieres?",
         options: [
-            { answer: "Galletas", img: "galletas.png", points: { "Hello Kitty": 4, "My Melody": 4, "Cinnamoroll": 4, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Comida saludable", img: "saludable.png", points: { "Hello Kitty": 2, "My Melody": 2, "Cinnamoroll": 2, "Chococat": 4, "Tuxedo Sam": 1, "Pochacco": 0, "Kuromi": 2, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Rollos de canela", img: "rollos_canela.png", points: { "Hello Kitty": 1, "My Melody": 1, "Cinnamoroll": 4, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Comida japonesa", img: "japonesa.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 1, "Tuxedo Sam": 4, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 2, "Badtz-Maru": 2 } },
-            { answer: "Pies", img: "pies.png", points: { "Hello Kitty": 2, "My Melody": 2, "Cinnamoroll": 2, "Chococat": 0, "Tuxedo Sam": 4, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 3, "Keroppi": 2, "Badtz-Maru": 0 } },
-            { answer: "Pasteles", img: "pasteles.png", points: { "Hello Kitty": 2, "My Melody": 2, "Cinnamoroll": 4, "Chococat": 1, "Tuxedo Sam": 1, "Pochacco": 2, "Kuromi": 4, "Pompompurin": 4, "Keroppi": 2, "Badtz-Maru": 1 } },
-            { answer: "Pudín", img: "pudin.png", points: { "Hello Kitty": 1, "My Melody": 1, "Cinnamoroll": 2, "Chococat": 1, "Tuxedo Sam": 0, "Pochacco": 1, "Kuromi": 1, "Pompompurin": 4, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Comida rápida", img: "comida_rapida.png", points: { "Hello Kitty": 0, "My Melody": 1, "Cinnamoroll": 0, "Chococat": 2, "Tuxedo Sam": 0, "Pochacco": 4, "Kuromi": 2, "Pompompurin": 2, "Keroppi": 2, "Badtz-Maru": 4 } }
+            { answer: "Galletas", img: "galletas.webp", points: { "Hello Kitty": 3, "My Melody": 5, "Cinnamoroll": 1, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Comida saludable", img: "saludable.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 1, "Chococat": 5, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 3, "Badtz-Maru": 0 } },
+            { answer: "Rollos de canela", img: "rollos_canela.webp", points: { "Hello Kitty": 0, "My Melody": 1, "Cinnamoroll": 5, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 3, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Comida japonesa", img: "japonesa.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 3, "Tuxedo Sam": 5, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 1 } },
+            { answer: "Pies", img: "pies.webp", points: { "Hello Kitty": 5, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 3, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 1, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Pasteles", img: "pasteles.webp", points: { "Hello Kitty": 0, "My Melody": 3, "Cinnamoroll": 1, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 5, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Pudín", img: "pudin.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 3, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 5, "Keroppi": 1, "Badtz-Maru": 0 } },
+            { answer: "Comida rápida", img: "comida_rapida.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 1, "Tuxedo Sam": 0, "Pochacco": 5, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 3 } }
         ]
     },
     {
         question: "¿Cómo describes tu personalidad?",
         options: [
-            { answer: "Amigable", img: "amigable.png", points: { "Hello Kitty": 5, "My Melody": 4, "Cinnamoroll": 3, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 2, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Creativo/a", img: "creativo.png", points: { "Hello Kitty": 0, "My Melody": 5, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 2, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Inteligente y analítico/a", img: "inteligente.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 5, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Travieso/a", img: "travieso.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 5, "Kuromi": 2, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Enérgico/a", img: "energico.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 2, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 5, "Badtz-Maru": 0 } },
-            { answer: "Rebelde", img: "rebelde.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 5, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 3 } },
-            { answer: "Divertido/a", img: "divertido.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 5, "Keroppi": 2, "Badtz-Maru": 0 } },
-            { answer: "Sarcastico/a", img: "sarcastico.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 5 } }
+            { answer: "Amigable", img: "amigable.webp", points: { "Hello Kitty": 5, "My Melody": 0, "Cinnamoroll": 3, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 1, "Badtz-Maru": 0 } },
+            { answer: "Creativo/a", img: "creativo.webp", points: { "Hello Kitty": 0, "My Melody": 5, "Cinnamoroll": 0, "Chococat": 3, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 1, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Inteligente y analítico/a", img: "inteligente.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 5, "Tuxedo Sam": 3, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 1 } },
+            { answer: "Travieso/a", img: "travieso.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 5, "Kuromi": 3, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 1 } },
+            { answer: "Enérgico/a", img: "energico.webp", points: { "Hello Kitty": 1, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 3, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 5, "Badtz-Maru": 0 } },
+            { answer: "Rebelde", img: "rebelde.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 1, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 5, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 3 } },
+            { answer: "Divertido/a", img: "divertido.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 3, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 5, "Keroppi": 1, "Badtz-Maru": 0 } },
+            { answer: "Sarcastico/a", img: "sarcastico.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 1, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 3, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 5 } }
         ]
     },
     {
         question: "¿Cuál es tu deporte favorito?",
         options: [
-            { answer: "Patinaje", img: "patinaje.png", points: { "Hello Kitty": 5, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Baile", img: "baile.png", points: { "Hello Kitty": 0, "My Melody": 5, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 2, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Natación", img: "natacion.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 5, "Chococat": 0, "Tuxedo Sam": 2, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 3, "Badtz-Maru": 0 } },
-            { answer: "Golf", img: "golf.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 5, "Tuxedo Sam": 2, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Béisbol", img: "beisbol.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 5, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 2 } },
-            { answer: "Fútbol", img: "futbol.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 3, "Kuromi": 0, "Pompompurin": 2, "Keroppi": 2, "Badtz-Maru": 0 } },
-            { answer: "Deportes extremos", img: "extremos.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 5, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 3 } },
-            { answer: "Voleibol", img: "voleibol.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 5, "Badtz-Maru": 0 } }
+            { answer: "Patinaje", img: "patinaje.webp", points: { "Hello Kitty": 3, "My Melody": 1, "Cinnamoroll": 5, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Baile", img: "baile.webp", points: { "Hello Kitty": 1, "My Melody": 5, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 3, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Natación", img: "natacion.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 1, "Chococat": 0, "Tuxedo Sam": 5, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 3, "Badtz-Maru": 0 } },
+            { answer: "Golf", img: "golf.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 5, "Tuxedo Sam": 3, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 1, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Béisbol", img: "beisbol.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 5, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 1, "Badtz-Maru": 3 } },
+            { answer: "Fútbol", img: "futbol.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 5, "Kuromi": 0, "Pompompurin": 3, "Keroppi": 1, "Badtz-Maru": 0 } },
+            { answer: "Deportes extremos", img: "extremos.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 1, "Kuromi": 5, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 3 } },
+            { answer: "Voleibol", img: "voleibol.webp", points: { "Hello Kitty": 3, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 1, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 5, "Badtz-Maru": 0 } }
         ]
     },
     {
         question: "¿Cuál es tu pasatiempo favorito?",
         options: [
-            { answer: "Cocinar", img: "cocinar.png", points: { "Hello Kitty": 4, "My Melody": 2, "Cinnamoroll": 1, "Chococat": 0, "Tuxedo Sam": 2, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 2, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Manualidades", img: "manualidades.png", points: { "Hello Kitty": 2, "My Melody": 4, "Cinnamoroll": 1, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 1, "Pompompurin": 1, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Escuchar música", img: "musica.png", points: { "Hello Kitty": 1, "My Melody": 2, "Cinnamoroll": 0, "Chococat": 1, "Tuxedo Sam": 1, "Pochacco": 0, "Kuromi": 4, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 3 } },
-            { answer: "Leer", img: "leer.png", points: { "Hello Kitty": 1, "My Melody": 0, "Cinnamoroll": 1, "Chococat": 4, "Tuxedo Sam": 2, "Pochacco": 0, "Kuromi": 2, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 2 } },
-            { answer: "Decorar pasteles", img: "pasteles.png", points: { "Hello Kitty": 4, "My Melody": 2, "Cinnamoroll": 4, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 2, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Dibujar", img: "dibujar.png", points: { "Hello Kitty": 1, "My Melody": 2, "Cinnamoroll": 1, "Chococat": 1, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 2, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Experimentar con ciencia", img: "ciencia.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 4, "Tuxedo Sam": 1, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 2 } },
-            { answer: "Jugar videojuegos", img: "videojuegos.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 3, "Tuxedo Sam": 1, "Pochacco": 4, "Kuromi": 2, "Pompompurin": 1, "Keroppi": 1, "Badtz-Maru": 3 } },
-            { answer: "Jugar al aire libre", img: "aire_libre.png", points: { "Hello Kitty": 1, "My Melody": 2, "Cinnamoroll": 2, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 4, "Kuromi": 0, "Pompompurin": 2, "Keroppi": 4, "Badtz-Maru": 0 } },
-            { answer: "Escribir", img: "escribir.png", points: { "Hello Kitty": 1, "My Melody": 1, "Cinnamoroll": 2, "Chococat": 2, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 2, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
-            { answer: "Ver películas", img: "peliculas.png", points: { "Hello Kitty": 2, "My Melody": 1, "Cinnamoroll": 2, "Chococat": 2, "Tuxedo Sam": 2, "Pochacco": 1, "Kuromi": 2, "Pompompurin": 2, "Keroppi": 1, "Badtz-Maru": 2 } },
-            { answer: "Programar", img: "programar.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 4, "Tuxedo Sam": 1, "Pochacco": 0, "Kuromi": 1, "Pompompurin": 0, "Keroppi": 2, "Badtz-Maru": 3 } },
+            { answer: "Cocinar", img: "cocinar.webp", points: { "Hello Kitty": 5, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 1, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 3, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Manualidades", img: "manualidades.webp", points: { "Hello Kitty": 1, "My Melody": 5, "Cinnamoroll": 3, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Escuchar música", img: "musica.webp", points: { "Hello Kitty": 0, "My Melody": 1, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 5, "Pompompurin": 0, "Keroppi": 3, "Badtz-Maru": 0 } },
+            { answer: "Leer", img: "leer.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 1, "Chococat": 3, "Tuxedo Sam": 5, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Decorar pasteles", img: "pasteles.webp", points: { "Hello Kitty": 1, "My Melody": 0, "Cinnamoroll": 3, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 5, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Dibujar", img: "dibujar.webp", points: { "Hello Kitty": 0, "My Melody": 3, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 1, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 5 } },
+            { answer: "Experimentar con ciencia", img: "ciencia.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 5, "Tuxedo Sam": 1, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 3 } },
+            { answer: "Jugar videojuegos", img: "videojuegos.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 1, "Tuxedo Sam": 0, "Pochacco": 3, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 5 } },
+            { answer: "Jugar al aire libre", img: "aire_libre.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 5, "Kuromi": 0, "Pompompurin": 1, "Keroppi": 3, "Badtz-Maru": 0 } },
+            { answer: "Escribir", img: "escribir.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 5, "Chococat": 1, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 3, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Ver películas", img: "peliculas.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 3, "Pompompurin": 1, "Keroppi": 0, "Badtz-Maru": 5 } },
+            { answer: "Programar", img: "programar.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 5, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 1, "Badtz-Maru": 3 } },
         ]
     },
     {
         question: "¿Cuál de estos lugares te gusta más?",
         options: [
-            { answer: "Jardín", img: "jardin.png", points: { "Hello Kitty": 4, "My Melody": 4, "Cinnamoroll": 1, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 2, "Keroppi": 2, "Badtz-Maru": 0 } },
-            { answer: "Bosque", img: "bosque.png", points: { "Hello Kitty": 0, "My Melody": 3, "Cinnamoroll": 1, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 1, "Kuromi": 0, "Pompompurin": 1, "Keroppi": 2, "Badtz-Maru": 0 } },
-            { answer: "Playa", img: "playa.png", points: { "Hello Kitty": 1, "My Melody": 0, "Cinnamoroll": 2, "Chococat": 1, "Tuxedo Sam": 4, "Pochacco": 1, "Kuromi": 0, "Pompompurin": 2, "Keroppi": 3, "Badtz-Maru": 1 } },
-            { answer: "Montañas", img: "montanas.png", points: { "Hello Kitty": 0, "My Melody": 1, "Cinnamoroll": 1, "Chococat": 1, "Tuxedo Sam": 0, "Pochacco": 4, "Kuromi": 0, "Pompompurin": 2, "Keroppi": 2, "Badtz-Maru": 0 } },
-            { answer: "Parque", img: "parque.png", points: { "Hello Kitty": 3, "My Melody": 2, "Cinnamoroll": 2, "Chococat": 1, "Tuxedo Sam": 0, "Pochacco": 4, "Kuromi": 0, "Pompompurin": 2, "Keroppi": 1, "Badtz-Maru": 0 } },
-            { answer: "Noche estrellada", img: "noche_estrellada.png", points: { "Hello Kitty": 1, "My Melody": 1, "Cinnamoroll": 2, "Chococat": 4, "Tuxedo Sam": 2, "Pochacco": 1, "Kuromi": 4, "Pompompurin": 1, "Keroppi": 1, "Badtz-Maru": 4 } },
-            { answer: "Lago", img: "lago.png", points: { "Hello Kitty": 1, "My Melody": 1, "Cinnamoroll": 2, "Chococat": 1, "Tuxedo Sam": 3, "Pochacco": 1, "Kuromi": 0, "Pompompurin": 2, "Keroppi": 4, "Badtz-Maru": 0 } },
-            { answer: "Noche oscura", img: "noche_oscura.png", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 3, "Tuxedo Sam": 1, "Pochacco": 1, "Kuromi": 4, "Pompompurin": 1, "Keroppi": 0, "Badtz-Maru": 4 } }
+            { answer: "Jardín", img: "jardin.webp", points: { "Hello Kitty": 5, "My Melody": 3, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 1, "Badtz-Maru": 0 } },
+            { answer: "Bosque", img: "bosque.webp", points: { "Hello Kitty": 0, "My Melody": 3, "Cinnamoroll": 0, "Chococat": 1, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 5, "Badtz-Maru": 0 } },
+            { answer: "Playa", img: "playa.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 5, "Pochacco": 1, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 3, "Badtz-Maru": 0 } },
+            { answer: "Montañas", img: "montanas.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 5, "Kuromi": 0, "Pompompurin": 1, "Keroppi": 0, "Badtz-Maru": 3 } },
+            { answer: "Parque", img: "parque.webp", points: { "Hello Kitty": 1, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 0, "Tuxedo Sam": 0, "Pochacco": 3, "Kuromi": 0, "Pompompurin": 5, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Noche estrellada", img: "noche_estrellada.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 5, "Chococat": 3, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 1, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 0 } },
+            { answer: "Lago", img: "lago.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 1, "Tuxedo Sam": 3, "Pochacco": 0, "Kuromi": 0, "Pompompurin": 0, "Keroppi": 5, "Badtz-Maru": 0 } },
+            { answer: "Noche oscura", img: "noche_oscura.webp", points: { "Hello Kitty": 0, "My Melody": 0, "Cinnamoroll": 0, "Chococat": 1, "Tuxedo Sam": 0, "Pochacco": 0, "Kuromi": 5, "Pompompurin": 0, "Keroppi": 0, "Badtz-Maru": 3 } }
         ]
     }
 ];
+
+const MAX_SELECTIONS = 2;
+const CHART_COLORS = ['#007cf0', '#00b4d8', '#48cae4'];
+const SHARE_URL = 'https://sanrio-quiz.vercel.app/';
 
 let scores = {
     "Hello Kitty": 0,
@@ -96,207 +100,249 @@ let scores = {
     "Kuromi": 0
 };
 let currentQuestion = 0;
-let answers = []; // Ahora cada elemento será un array de índices seleccionados
+let answers = []; // Cada elemento es un array con los índices elegidos en esa pregunta
+let lastResult = null;
+
+const $ = (id) => document.getElementById(id);
+
+// "Badtz-Maru" -> "assets/badtz_maru.webp"
+const characterImage = (name) => `assets/${name.toLowerCase().replace(/[ -]/g, '_')}.webp`;
+
+// "Hello Kitty" -> "https://sanrio-quiz.vercel.app/r/hello-kitty/"
+// Cada personaje tiene su propia página para que WhatsApp muestre su foto en la vista previa del link
+const characterShareUrl = (name) => `${SHARE_URL}r/${name.toLowerCase().replace(/ /g, '-')}/`;
+
+// Muestra una pantalla con una pequeña animación de entrada
+function showScreen(id) {
+    ['start-screen', 'quiz-screen', 'result-container'].forEach((screen) => {
+        $(screen).classList.toggle('hidden', screen !== id);
+    });
+    replayAnimation($(id), 'screen-enter');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function replayAnimation(el, className) {
+    el.classList.remove(className);
+    void el.offsetWidth; // fuerza al navegador a reiniciar la animación
+    el.classList.add(className);
+}
 
 function displayQuestion(index) {
     const question = questions[index];
-    document.getElementById('question').textContent = question.question;
-
-    const optionsContainer = document.getElementById('options-container');
-    optionsContainer.innerHTML = '';
-
-    // Inicializa el array si no existe
     if (!Array.isArray(answers[index])) answers[index] = [];
 
+    $('question').textContent = question.question;
+    $('progress-label').textContent = `Pregunta ${index + 1} de ${questions.length}`;
+    $('progress-fill').style.width = `${(index / questions.length) * 100}%`;
+
+    const optionsContainer = $('options-container');
+    optionsContainer.innerHTML = '';
+
     question.options.forEach((option, i) => {
-        // Crea el recuadro de la opción
-        const optionDiv = document.createElement('div');
-        optionDiv.className = 'option';
-        optionDiv.onclick = () => toggleOption(index, i);
-
-        // El recuadro solo tendrá la imagen
-        if (option.img) {
-            const img = document.createElement('img');
-            img.src = `assets/${option.img}`;
-            img.alt = option.answer;
-            img.className = 'option-img'; // Para estilos
-            optionDiv.appendChild(img);
-        }
-
-        // Marca las opciones seleccionadas
-        if (answers[index].includes(i)) {
-            optionDiv.classList.add('selected');
-            optionDiv.style.outline = '4px solid var(--primary-blue)';
-            optionDiv.style.boxShadow = '0 0 20px var(--shadow-color)';
-        }
-
-        // Contenedor para recuadro + nombre
-        const wrapper = document.createElement('div');
+        const wrapper = document.createElement('button');
+        wrapper.type = 'button';
         wrapper.className = 'option-wrapper';
-        wrapper.appendChild(optionDiv);
+        wrapper.setAttribute('aria-pressed', 'false');
+        wrapper.onclick = () => toggleOption(index, i, wrapper);
 
-        // Nombre debajo del recuadro
-        const label = document.createElement('div');
+        const box = document.createElement('div');
+        box.className = 'option';
+        box.innerHTML = `
+            <img class="option-img" src="assets/${option.img}" alt="" loading="lazy">
+            <span class="option-check" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            </span>`;
+        wrapper.appendChild(box);
+
+        const label = document.createElement('span');
         label.className = 'option-label';
         label.textContent = option.answer;
         wrapper.appendChild(label);
 
         optionsContainer.appendChild(wrapper);
+        setSelected(wrapper, answers[index].includes(i));
     });
 
-    // Botones
-    document.getElementById('prev-button').style.display = index === 0 ? 'none' : 'inline-block';
-    document.getElementById('next-button').textContent = (index === questions.length - 1) ? 'Ver resultado' : 'Siguiente';
+    $('prev-button').style.visibility = index === 0 ? 'hidden' : 'visible';
+    $('next-button').textContent = index === questions.length - 1 ? 'Ver resultado' : 'Siguiente';
+    updateSelectionState(index);
+    replayAnimation($('question-container'), 'screen-enter');
 }
 
-function toggleOption(qIndex, optionIndex) {
-    if (!Array.isArray(answers[qIndex])) answers[qIndex] = [];
-    const idx = answers[qIndex].indexOf(optionIndex);
-    if (idx > -1) {
-        answers[qIndex].splice(idx, 1); // Quitar si ya está
-    } else {
-        answers[qIndex].push(optionIndex); // Agregar si no está
-    }
-    displayQuestion(qIndex);
+function setSelected(wrapper, selected) {
+    wrapper.classList.toggle('selected', selected);
+    wrapper.setAttribute('aria-pressed', String(selected));
 }
+
+// Marca o desmarca sin volver a dibujar todas las opciones (así no parpadean las imágenes)
+function toggleOption(qIndex, optionIndex, wrapper) {
+    const selected = answers[qIndex];
+    const pos = selected.indexOf(optionIndex);
+
+    if (pos > -1) {
+        selected.splice(pos, 1);
+        setSelected(wrapper, false);
+    } else if (selected.length >= MAX_SELECTIONS) {
+        replayAnimation($('selection-hint'), 'warn');
+        return;
+    } else {
+        selected.push(optionIndex);
+        setSelected(wrapper, true);
+    }
+    updateSelectionState(qIndex);
+}
+
+function updateSelectionState(qIndex) {
+    const count = answers[qIndex].length;
+    const hint = $('selection-hint');
+    hint.classList.remove('warn');
+    hint.textContent = count === 0 ? `Elige hasta ${MAX_SELECTIONS}` : `${count} de ${MAX_SELECTIONS} elegidas`;
+    $('next-button').disabled = count === 0;
+}
+
+// Cuántas respuestas elegidas tienen a cada personaje como principal (sirve para desempatar)
+let mainPicks = {};
 
 function calculateScores() {
-    // Reinicia los scores
-    for (let key in scores) scores[key] = 0;
+    for (const key in scores) scores[key] = 0;
+    mainPicks = {};
     answers.forEach((selectedIndices, qIndex) => {
-        if (Array.isArray(selectedIndices)) {
-            selectedIndices.forEach(optionIndex => {
-                const points = questions[qIndex].options[optionIndex].points;
-                for (const character in points) {
-                    scores[character] += points[character];
-                }
-            });
-        }
+        selectedIndices.forEach((optionIndex) => {
+            const points = questions[qIndex].options[optionIndex].points;
+            const best = Math.max(...Object.values(points));
+            for (const character in points) {
+                scores[character] += points[character];
+                if (points[character] === best) mainPicks[character] = (mainPicks[character] || 0) + 1;
+            }
+        });
     });
 }
 
-document.getElementById('next-button').onclick = function() {
-    if (!answers[currentQuestion] || answers[currentQuestion].length === 0) {
-        alert('Por favor selecciona al menos una opción antes de continuar.');
-        return;
-    }
-    if (currentQuestion < questions.length - 1) {
-        currentQuestion++;
-        displayQuestion(currentQuestion);
-    } else {
-        calculateScores();
-        showResult();
-    }
-    window.scrollTo({ top: 0, behavior: "smooth" });
-};
+// Ordena por puntaje; si hay empate, gana el que más veces fue respuesta principal, y si sigue empatado, al azar
+function ranking() {
+    return Object.entries(scores)
+        .map(([name, value]) => ({ name, value, picks: mainPicks[name] || 0, luck: Math.random() }))
+        .sort((a, b) => b.value - a.value || b.picks - a.picks || a.luck - b.luck);
+}
 
-document.getElementById('prev-button').onclick = function() {
-    if (currentQuestion > 0) {
-        currentQuestion--;
-        displayQuestion(currentQuestion);
-    }
-    window.scrollTo({ top: 0, behavior: "smooth" });
-};
-
-document.getElementById('restart-button').onclick = function() {
-    // Reinicia variables
-    currentQuestion = 0;
-    answers = [];
-    for (let key in scores) scores[key] = 0;
-
-    // Oculta el resultado y muestra el quiz
-    document.getElementById('result-container').classList.add('hidden');
-    document.getElementById('question-container').style.display = '';
-    document.querySelector('.navigation-buttons').style.display = '';
-    displayQuestion(0);
-};
+// Reparte 100% entre los 3 primeros, redondeando de forma que la suma dé exactamente 100
+function toPercentages(values) {
+    const total = values.reduce((a, b) => a + b, 0) || 1;
+    const raw = values.map((v) => (v / total) * 100);
+    const result = raw.map(Math.floor);
+    let missing = 100 - result.reduce((a, b) => a + b, 0);
+    raw.map((v, i) => ({ i, rest: v - Math.floor(v) }))
+        .sort((a, b) => b.rest - a.rest)
+        .forEach(({ i }) => {
+            if (missing > 0) {
+                result[i]++;
+                missing--;
+            }
+        });
+    return result;
+}
 
 function showResult() {
-    document.getElementById('question-container').style.display = 'none';
-    document.querySelector('.navigation-buttons').style.display = 'none';
-    const resultContainer = document.getElementById('result-container');
-    resultContainer.classList.remove('hidden');
+    const top3 = ranking().slice(0, 3);
+    const percentages = toPercentages(top3.map((t) => t.value));
+    const main = top3[0];
+    lastResult = { name: main.name, percentage: percentages[0] };
 
-    // Ordenar personajes por puntaje
-    const sorted = Object.entries(scores)
-        .map(([name, value]) => ({ name, value }))
-        .sort((a, b) => b.value - a.value);
+    showScreen('result-container');
+    replayAnimation($('result-container'), 'reveal');
 
-    const totalPoints = sorted.reduce((a, b) => a + b.value, 0) || 1;
-    const top3 = sorted.slice(0, 3);
+    $('result-name').textContent = main.name;
+    $('result-description').textContent = characterDescriptions[main.name] || '';
+    $('result-percentage').textContent = `${percentages[0]}% de afinidad`;
+    $('result-main-img').src = characterImage(main.name);
+    $('result-main-img').alt = main.name;
 
-    // Principal
-    const resultCharacter = top3[0].name;
-    const percentage = Math.round((top3[0].value / totalPoints) * 100);
+    $('top3-list').innerHTML = top3.map((t, i) => `
+        <li class="top3-item" style="--swatch:${CHART_COLORS[i]}">
+            <img src="${characterImage(t.name)}" alt="">
+            <span class="top3-name">${i + 1}. ${t.name}</span>
+            <span class="top3-pct">${percentages[i]}%</span>
+        </li>`).join('');
 
-    document.getElementById('result-name').textContent = resultCharacter;
-    document.getElementById('result-description').textContent = characterDescriptions[resultCharacter] || "";
-    document.getElementById('result-percentage').textContent = `Afinidad: ${percentage}%`;
+    drawChart(top3.map((t) => t.name), percentages);
+}
 
-    // Imagen principal
-    const mainImgName = resultCharacter.toLowerCase().replace(/ /g, '_').replace(/-/g, '_') + '.png';
-    const mainImg = document.getElementById('result-main-img');
-    mainImg.src = `assets/${mainImgName}`;
-    mainImg.alt = resultCharacter;
-    mainImg.style.display = 'block';
-    mainImg.style.margin = '0 auto 20px';
-
-    // Gráfico de torta con los 3 principales
-    const ctx = document.getElementById('result-chart').getContext('2d');
-    if (window.resultChart) window.resultChart.destroy(); // Borra gráfico anterior si existe
-    window.resultChart = new Chart(ctx, {
+function drawChart(labels, data) {
+    if (typeof Chart === 'undefined') return; // si el CDN no carga, el resultado igual se ve
+    if (window.resultChart) window.resultChart.destroy();
+    window.resultChart = new Chart($('result-chart').getContext('2d'), {
         type: 'doughnut',
         data: {
-            labels: top3.map(t => t.name),
-            datasets: [{
-                data: top3.map(t => Math.round((t.value / totalPoints) * 100)),
-                backgroundColor: [
-                    '#007cf0', // primary blue
-                    '#00b4d8', // secondary blue
-                    '#48cae4'  // light blue
-                ],
-                borderWidth: 2
-            }]
+            labels,
+            datasets: [{ data, backgroundColor: CHART_COLORS, borderWidth: 2 }]
         },
         options: {
             plugins: {
                 legend: { display: false },
-                title: {
-                    display: false // <--- Desactiva el título interno
-                }
+                tooltip: { callbacks: { label: (ctx) => ` ${ctx.label}: ${ctx.parsed}%` } }
             },
             cutout: '65%',
-            responsive: false
+            responsive: false,
+            animation: { animateRotate: true, duration: 1200 }
         }
     });
-
-    // Muestra los nombres y porcentajes de los otros dos personajes
-    let labelsHtml = '';
-    for (let i = 1; i < top3.length; i++) {
-        labelsHtml += `<div style="font-size:16px;color:var(--primary-blue);font-weight:700;margin-bottom:12px;">
-            ${i+1}. ${top3[i].name}: ${Math.round((top3[i].value / totalPoints) * 100)}%
-        </div>`;
-    }
-    document.getElementById('top3-labels').innerHTML = labelsHtml;
-
-    let imagesHtml = '';
-    for (let i = 1; i < top3.length; i++) {
-        // Convierte el nombre a minúsculas y reemplaza espacios por guiones bajos
-        const imgName = top3[i].name.toLowerCase().replace(/ /g, '_').replace(/-/g, '_') + '.png';
-        imagesHtml += `
-            <div style="display:inline-block;margin:10px;text-align:center;transition:transform 0.3s ease;" class="secondary-char-item">
-                <img src="assets/${imgName}" alt="${top3[i].name}" style="width:70px;height:70px;object-fit:contain;border-radius:15px;border:3px solid var(--secondary-cyan);background:#fff;box-shadow:0 4px 12px var(--shadow-color);">
-                <div style="font-size:14px;color:var(--primary-blue);font-weight:700;margin-top:8px;">${top3[i].name}</div>
-            </div>
-        `;
-    }
-    document.getElementById('top3-labels').innerHTML += `<div style="margin-top:10px;">${imagesHtml}</div>`;
 }
 
-document.addEventListener('DOMContentLoaded', () => {
+async function shareResult() {
+    if (!lastResult) return;
+    const text = `¡Me salió ${lastResult.name} con ${lastResult.percentage}% de afinidad en el Sanrio Quiz! ¿Qué personaje eres tú?`;
+    const url = characterShareUrl(lastResult.name);
+    const button = $('share-button');
+
+    if (navigator.share) {
+        try {
+            await navigator.share({ title: 'Sanrio Quiz', text, url });
+        } catch (e) {
+            // La persona cerró el menú de compartir: no pasa nada
+        }
+        return;
+    }
+
+    try {
+        await navigator.clipboard.writeText(`${text} ${url}`);
+        button.textContent = '¡Copiado!';
+    } catch (e) {
+        window.open(`https://wa.me/?text=${encodeURIComponent(`${text} ${url}`)}`, '_blank', 'noopener');
+    }
+    setTimeout(() => { button.textContent = 'Compartir resultado'; }, 2000);
+}
+
+function startQuiz() {
+    currentQuestion = 0;
+    answers = [];
+    showScreen('quiz-screen');
     displayQuestion(0);
-    document.getElementById('result-container').classList.add('hidden'); // Esto lo oculta al cargar
-});
+}
+
+$('start-button').onclick = startQuiz;
+$('restart-button').onclick = startQuiz;
+$('share-button').onclick = shareResult;
+
+$('next-button').onclick = function () {
+    if (!answers[currentQuestion] || answers[currentQuestion].length === 0) return;
+    if (currentQuestion < questions.length - 1) {
+        currentQuestion++;
+        displayQuestion(currentQuestion);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+        calculateScores();
+        showResult();
+    }
+};
+
+$('prev-button').onclick = function () {
+    if (currentQuestion > 0) {
+        currentQuestion--;
+        displayQuestion(currentQuestion);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+};
+
 
 const characterDescriptions = {
     "Hello Kitty": "Hello Kitty es una figura emblemática de amabilidad y optimismo. Siempre está dispuesta a ayudar a los demás, lo que la convierte en una amiga leal y confiable. Su personalidad amigable la hace popular entre todos, y su capacidad para escuchar y ofrecer apoyo la convierte en una confidente ideal.",

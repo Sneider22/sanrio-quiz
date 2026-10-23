@@ -1,38 +1,42 @@
 # Sanrio Quiz
 
-¡Descubre qué personaje de Sanrio eres!  
-Este es un quiz interactivo hecho en HTML, CSS y JavaScript puro, con resultados visuales y responsividad para móvil.
+¡Descubre qué personaje de Sanrio eres!
+Quiz interactivo hecho en HTML, CSS y JavaScript puro: [sanrio-quiz.vercel.app](https://sanrio-quiz.vercel.app)
 
 ## Características
 
-- Preguntas con imágenes y selección múltiple.
-- Resultados visuales con gráfico de torta (usando Chart.js).
-- Diseño responsivo, optimizado para móvil y escritorio.
-- Paleta de colores en tonos azules y blancos.
-- Pie de página con crédito a la creadora.
-- Sin opción de guardar resultado como imagen (eliminado por simplicidad y privacidad).
+- Pantalla de inicio y barra de progreso.
+- 6 preguntas con imágenes; en cada una se pueden elegir hasta 2 opciones.
+- Resultado animado con el personaje principal y gráfico de afinidad de los 3 primeros (Chart.js).
+- Botón para compartir el resultado: el link muestra la foto del personaje que te salió en la vista previa de WhatsApp y redes.
+- Puntajes equilibrados: cada personaje sale en ~10% de las partidas.
+- Vista previa al compartir el link en redes (Open Graph).
+- Diseño responsivo, optimizado para móvil y escritorio, en tonos azules y blancos.
+- Imágenes en WebP para que cargue rápido.
 
-## Instalación y uso
+## Estructura
 
-1. Clona este repositorio o descarga los archivos.
-2. Asegúrate de tener la estructura:
-    ```
-    sanrio_quiz/
-    ├── index.html
-    ├── style.css
-    ├── main.js
-    └── assets/
-        └── (todas las imágenes .png usadas en el quiz)
-    ```
-3. Abre `index.html` en tu navegador favorito.
+```
+sanrio-quiz/
+├── index.html
+├── style.css
+├── main.js       (preguntas, puntajes y descripciones de los personajes)
+├── favicon.png
+├── r/            (una página por personaje, solo para la vista previa al compartir)
+└── assets/       (imágenes .webp, og.jpg y share/ con la vista previa de cada personaje)
+```
+
+## Uso
+
+Abre `index.html` en tu navegador. No necesita instalación.
 
 ## Dependencias
 
-- [Chart.js](https://www.chartjs.org/) (CDN incluido en el HTML)
+- [Chart.js 4.4.1](https://www.chartjs.org/) (CDN incluido en el HTML)
 
 ## Créditos
 
-- Idea de Sinai ♥  
+- Idea de Sinai ♥
 
 ---
 
